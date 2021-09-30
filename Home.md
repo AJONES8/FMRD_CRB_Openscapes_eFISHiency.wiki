@@ -26,5 +26,5 @@ sources of data.
 # Stakeholder Perspective Sub-Project
 
 ## Stakeholder Contact List
-(https://docs.google.com/spreadsheets/d/1cdt6B94OVcIscMZCtjGEMk7ySgxu4obJUscMSvIoGNA/edit?usp=sharing)
+[Contact list](https://docs.google.com/spreadsheets/d/1cdt6B94OVcIscMZCtjGEMk7ySgxu4obJUscMSvIoGNA/edit?usp=sharing)
 
