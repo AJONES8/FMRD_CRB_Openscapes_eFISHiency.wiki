@@ -29,5 +29,5 @@ sources of data.
 [Contact list](https://docs.google.com/spreadsheets/d/1cdt6B94OVcIscMZCtjGEMk7ySgxu4obJUscMSvIoGNA/edit?usp=sharing)
 
 ## Questions for Stakeholders
-[Conversation guide] ((https://docs.google.com/document/d/1JL3Q2yUAqScOxh2HKXdQnlzM5OFXFXLKB_u19pwmVv4/edit?usp=sharing)
+[Conversation guide](https://docs.google.com/document/d/1JL3Q2yUAqScOxh2HKXdQnlzM5OFXFXLKB_u19pwmVv4/edit?usp=sharing)
 
